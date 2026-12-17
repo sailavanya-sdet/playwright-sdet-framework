@@ -1,0 +1,12 @@
+{
+  "name": "playwright-sdet-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/home.spec.ts",
+    "test:api": "playwright test tests/api",
+    "report": "playwright show-report"
+  },
+  "devDependencies": { "@playwright/test": "^1.49.0", "@types/node": "^22.0.0", "typescript": "^5.7.0" }
+}
